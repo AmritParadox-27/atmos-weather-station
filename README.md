@@ -83,3 +83,4 @@ This project is intended to develop practical knowledge of:
 ## 📜 License
 
 To be decided before public release.
+![ATMOS Concept Design](media/image.png)
