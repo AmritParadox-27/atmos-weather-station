@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">ATMOS preliminary wiring diagram</title>
+  <desc id="desc">Proposed, untested ESP32 wiring overview showing shared I2C connections to BME280, BH1750, and SSD1306 modules, plus SPI connections to a MicroSD module.</desc>
+  <defs>
+    <marker id="arrow-blue" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrow-amber" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#d97706"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; fill: #172033; }
+      .title { font-size: 30px; font-weight: 700; }
+      .sub { font-size: 16px; fill: #475569; }
+      .block-title { font-size: 20px; font-weight: 700; }
+      .label { font-size: 16px; }
+      .small { font-size: 14px; fill: #475569; }
+      .pin { font-size: 15px; font-family: Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="760" rx="24" fill="#f8fafc"/>
+  <text x="52" y="58" class="title">ATMOS — preliminary wiring diagram</text>
+  <text x="52" y="87" class="sub">Conceptual interconnections from the planning circuit document</text>
+  <rect x="951" y="34" width="195" height="36" rx="18" fill="#fff7ed" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="1048" y="58" text-anchor="middle" font-size="14" font-weight="700" fill="#9a3412">PROPOSED · UNTESTED</text>
+
+  <rect x="52" y="145" width="318" height="430" rx="18" fill="#e8f1ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="78" y="184" class="block-title">ESP32 development board</text>
+  <text x="78" y="211" class="small">Proposed board family; exact revision TBD</text>
+  <line x1="78" y1="230" x2="344" y2="230" stroke="#93c5fd" stroke-width="2"/>
+  <text x="82" y="270" class="pin">GPIO 21  →  I2C SDA</text>
+  <text x="82" y="307" class="pin">GPIO 22  →  I2C SCL</text>
+  <line x1="78" y1="329" x2="344" y2="329" stroke="#bfdbfe" stroke-width="1.5"/>
+  <text x="82" y="369" class="pin">GPIO 18  →  SPI SCK</text>
+  <text x="82" y="406" class="pin">GPIO 19  →  SPI MISO</text>
+  <text x="82" y="443" class="pin">GPIO 23  →  SPI MOSI</text>
+  <text x="82" y="480" class="pin">GPIO 13  →  SPI CS</text>
+  <line x1="78" y1="502" x2="344" y2="502" stroke="#bfdbfe" stroke-width="1.5"/>
+  <text x="82" y="539" class="pin">3V3 / GND — verify modules</text>
+
+  <rect x="465" y="170" width="235" height="154" rx="16" fill="#eff6ff" stroke="#60a5fa" stroke-width="2"/>
+  <text x="582" y="207" text-anchor="middle" class="block-title">Shared I2C bus</text>
+  <text x="582" y="243" text-anchor="middle" class="pin">SDA · GPIO 21</text>
+  <text x="582" y="274" text-anchor="middle" class="pin">SCL · GPIO 22</text>
+  <text x="582" y="303" text-anchor="middle" class="small">Proposed bus; addresses TBD</text>
+
+  <path d="M370 267 H420 V247 H465" fill="none" stroke="#2563eb" stroke-width="4" marker-end="url(#arrow-blue)"/>
+  <path d="M370 307 H435 V276 H465" fill="none" stroke="#2563eb" stroke-width="3" stroke-dasharray="7 5"/>
+  <text x="404" y="229" class="small" fill="#1d4ed8">I2C</text>
+
+  <rect x="850" y="135" width="294" height="92" rx="14" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+  <text x="878" y="174" class="block-title">BME280 module</text>
+  <text x="878" y="202" class="small">Temperature · humidity · pressure</text>
+  <rect x="850" y="254" width="294" height="92" rx="14" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+  <text x="878" y="293" class="block-title">BH1750 module</text>
+  <text x="878" y="321" class="small">Ambient light</text>
+  <rect x="850" y="373" width="294" height="92" rx="14" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+  <text x="878" y="412" class="block-title">SSD1306 OLED module</text>
+  <text x="878" y="440" class="small">Display</text>
+  <path d="M700 205 H775 V181 H850" fill="none" stroke="#2563eb" stroke-width="3" marker-end="url(#arrow-blue)"/>
+  <path d="M700 245 H790 V300 H850" fill="none" stroke="#2563eb" stroke-width="3" marker-end="url(#arrow-blue)"/>
+  <path d="M700 285 H805 V419 H850" fill="none" stroke="#2563eb" stroke-width="3" marker-end="url(#arrow-blue)"/>
+  <text x="754" y="169" class="small" fill="#1d4ed8">I2C</text>
+  <text x="754" y="286" class="small" fill="#1d4ed8">I2C</text>
+  <text x="754" y="405" class="small" fill="#1d4ed8">I2C</text>
+
+  <rect x="850" y="514" width="294" height="116" rx="14" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+  <text x="878" y="553" class="block-title">MicroSD module</text>
+  <text x="878" y="582" class="small">SPI storage · 3.3 V compatibility TBD</text>
+  <text x="878" y="608" class="small">Exact module and card not selected</text>
+  <path d="M370 369 H430 V477 H780 V571 H850" fill="none" stroke="#d97706" stroke-width="4" marker-end="url(#arrow-amber)"/>
+  <text x="477" y="463" class="small" fill="#b45309">SPI · GPIO 18 / 19 / 23 / 13</text>
+
+  <rect x="52" y="655" width="1092" height="70" rx="14" fill="#fff7ed" stroke="#fdba74" stroke-width="1.5"/>
+  <text x="76" y="684" class="label" font-weight="700">Planning diagram only — not a PCB layout or verified electrical schematic.</text>
+  <text x="76" y="708" class="small">Confirm board pinout, breakout voltages, addresses, and power needs before wiring. No hardware has been purchased or tested.</text>
+</svg>

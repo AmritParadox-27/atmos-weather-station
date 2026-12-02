@@ -65,7 +65,7 @@ ATMOS will consist of three main sections:
 - circuit-design.md and system-architecture.md — preliminary planning documents
 - firmware/ — untested ESP32 starter scaffold
 - enclosure/ — editable preliminary OpenSCAD enclosure envelope
-- media/ — concept/reference image; no build-progress photos yet
+- media/ — concept/reference image and preliminary wiring diagram; no build-progress photos yet
 - JOURNAL.md — development journal
 
 ## 🚀 Development Status
@@ -97,10 +97,16 @@ This project is intended to develop practical knowledge of:
 - CAD and product design
 - Environmental data analysis
 
-## 📜 License
-
-To be decided before public release.
+## Design visuals
 
 ![ATMOS concept reference — not a photo of project progress](media/concept-reference.png)
 
 This existing concept illustration shows the intended visual direction only. It is not a photo of a built device and does not demonstrate hardware progress or testing.
+
+![ATMOS preliminary wiring diagram — proposed and untested](media/preliminary-wiring.svg)
+
+This is a conceptual wiring view of the proposed ESP32, shared I2C sensors/display, and MicroSD SPI connection. It is not a PCB layout or a hardware-validated schematic; confirm the exact board and breakout modules before wiring.
+
+## 📜 License
+
+To be decided before public release.
