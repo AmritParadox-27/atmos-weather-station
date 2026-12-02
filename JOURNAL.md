@@ -1,14 +1,20 @@
+---
+title: "ATMOS — Development Journal"
+---
+
 # ATMOS — Development Journal
 
 ## Entry 1: Project Kickoff
 
 Date: 2 December 2026  
 Status: Planning and research
-Time spent: 1 hour (reported by the project owner; not independently timed)
+**Total time spent: 1 hour**
+
+Duration reported by the project owner; it was not independently timed.
 
 ### Concept Reference Image
 
-![ATMOS concept reference — not a photo of project progress](media/concept-reference.png)
+![ATMOS concept reference — not a progress photo](https://raw.githubusercontent.com/AmritParadox-27/atmos-weather-station/main/media/concept-reference.png)
 
 This is the existing concept illustration for visual reference only. It is not a progress photo and does not show built or tested hardware.
 
