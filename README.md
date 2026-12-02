@@ -103,9 +103,9 @@ This project is intended to develop practical knowledge of:
 
 This existing concept illustration shows the intended visual direction only. It is not a photo of a built device and does not demonstrate hardware progress or testing.
 
-![ATMOS preliminary wiring diagram — proposed and untested](media/preliminary-wiring.svg)
+![ATMOS conceptual wiring schematic — proposed and untested](media/preliminary-wiring.svg)
 
-This is a conceptual wiring view of the proposed ESP32, shared I2C sensors/display, and MicroSD SPI connection. It is not a PCB layout or a hardware-validated schematic; confirm the exact board and breakout modules before wiring.
+This illustrative schematic shows the proposed ESP32, shared I2C sensors/display, and MicroSD SPI connections. It is not a PCB layout or a validated circuit; confirm the exact board and breakout modules before wiring.
 
 ## 📜 License
 

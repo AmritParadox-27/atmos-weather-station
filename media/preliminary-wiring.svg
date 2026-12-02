@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
-  <title id="title">ATMOS preliminary wiring diagram</title>
-  <desc id="desc">Proposed, untested ESP32 wiring overview showing shared I2C connections to BME280, BH1750, and SSD1306 modules, plus SPI connections to a MicroSD module.</desc>
+  <title id="title">ATMOS preliminary wiring schematic</title>
+  <desc id="desc">Conceptual, proposed, untested ESP32 wiring schematic showing shared I2C connections to BME280, BH1750, and SSD1306 modules, plus SPI connections to a MicroSD module.</desc>
   <defs>
     <marker id="arrow-blue" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
       <path d="M0,0 L10,5 L0,10 Z" fill="#2563eb"/>
@@ -20,7 +20,7 @@
   </defs>
 
   <rect width="1200" height="760" rx="24" fill="#f8fafc"/>
-  <text x="52" y="58" class="title">ATMOS — preliminary wiring diagram</text>
+  <text x="52" y="58" class="title">ATMOS — preliminary wiring schematic</text>
   <text x="52" y="87" class="sub">Conceptual interconnections from the planning circuit document</text>
   <rect x="951" y="34" width="195" height="36" rx="18" fill="#fff7ed" stroke="#c2410c" stroke-width="1.5"/>
   <text x="1048" y="58" text-anchor="middle" font-size="14" font-weight="700" fill="#9a3412">PROPOSED · UNTESTED</text>
@@ -73,6 +73,6 @@
   <text x="477" y="463" class="small" fill="#b45309">SPI · GPIO 18 / 19 / 23 / 13</text>
 
   <rect x="52" y="655" width="1092" height="70" rx="14" fill="#fff7ed" stroke="#fdba74" stroke-width="1.5"/>
-  <text x="76" y="684" class="label" font-weight="700">Planning diagram only — not a PCB layout or verified electrical schematic.</text>
+  <text x="76" y="684" class="label" font-weight="700">Illustrative schematic only — not a PCB layout or validated electrical design.</text>
   <text x="76" y="708" class="small">Confirm board pinout, breakout voltages, addresses, and power needs before wiring. No hardware has been purchased or tested.</text>
 </svg>
