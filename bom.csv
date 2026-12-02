@@ -1,0 +1,16 @@
+Part,Quantity,Reference link,Estimated unit price (INR),Purchase link,Status
+ESP32 development board (exact board and revision TBD),1,https://docs.espressif.com/projects/esp-idf/en/release-v4.2/esp32/hw-reference/esp32/get-started-devkitc.html,TBD,Not selected,Proposed; not purchased or tested
+BME280 breakout module (vendor and board model TBD),1,https://www.bosch-sensortec.com/en/products/environmental-sensors/humidity-sensors-bme280/,TBD,Not selected,Proposed; breakout pinout not verified
+BH1750 light sensor module (vendor and board model TBD),1,https://fscdn.rohm.com/en/products/databook/reliability/ic/sensor/light/quabh1750fvi.pdf,TBD,Not selected,Proposed; breakout pinout not verified
+SSD1306 OLED module (size and interface TBD),1,https://www.solomon-systech.com/en/product-category/oled-display/oled-display-ic,TBD,Not selected,Proposed; module not selected
+MicroSD SPI module (3.3 V compatibility to verify),1,https://github.com/arduino-libraries/SD,TBD,Not selected,Proposed; exact module not selected
+MicroSD card (8 GB or compatible; exact card TBD),1,https://www.sdcard.org/developers/sd-standard-overview/,TBD,Not selected,Proposed; not purchased or tested
+Breadboard,1,Not selected; generic size TBD,TBD,Not selected,Proposed; not purchased
+Jumper wires,As required,Not selected; type and length TBD,TBD,Not selected,Proposed; not purchased
+Perfboard or prototype PCB,1,Not selected; dimensions TBD,TBD,Not selected,Proposed; not purchased
+Headers and connectors,As required,Not selected; types TBD,TBD,Not selected,Proposed; not purchased
+Weather-resistant enclosure,1,Preliminary editable envelope in enclosure/atmos-preliminary-envelope.scad,TBD,Not selected,Proposed; dimensions and weather protection unverified
+Sensor radiation shield,1,Not selected; design TBD,TBD,Not selected,Proposed; not purchased
+Mounting hardware,As required,Not selected; types TBD,TBD,Not selected,Proposed; not purchased
+Certified protected USB power bank,1,Not selected; model TBD,TBD,Not selected,Proposed; not purchased
+USB cable,1,Not selected; connector type TBD,TBD,Not selected,Proposed; not purchased

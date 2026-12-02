@@ -4,6 +4,13 @@
 
 Date: 2 December 2026  
 Status: Planning and research
+Time spent: 1 hour (reported by the project owner; not independently timed)
+
+### Concept Reference Image
+
+![ATMOS concept reference — not a photo of project progress](media/concept-reference.png)
+
+This is the existing concept illustration for visual reference only. It is not a progress photo and does not show built or tested hardware.
 
 ### Project Overview
 ATMOS is a planned portable Wi-Fi environmental monitoring station built around an ESP32 microcontroller.

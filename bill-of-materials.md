@@ -4,6 +4,8 @@
 **Status:** Initial planning  
 **Currency:** INR (₹)
 
+The structured planning list with component references, TBD prices, and purchase-link status is in bom.csv. All components remain proposed; the links are references, not confirmed purchases or selected vendors.
+
 ## 1. Main Electronics
 
 | Component | Quantity | Purpose | Status |
